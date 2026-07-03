@@ -1,0 +1,6 @@
+@CompileDocuments_HostAddress = http://localhost:5171
+
+GET {{CompileDocuments_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

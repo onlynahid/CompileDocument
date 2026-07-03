@@ -1,0 +1,12 @@
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\bin\Debug\net8.0\Compile.Documents.Business.deps.json
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\bin\Debug\net8.0\Compile.Documents.Business.dll
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\bin\Debug\net8.0\Compile.Documents.Business.pdb
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\Compile.Documents.Business.csproj.AssemblyReference.cache
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\Compile.Documents.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\Compile.Documents.Business.AssemblyInfoInputs.cache
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\Compile.Documents.Business.AssemblyInfo.cs
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\Compile.Documents.Business.csproj.CoreCompileInputs.cache
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\Compile.Documents.Business.dll
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\refint\Compile.Documents.Business.dll
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\Compile.Documents.Business.pdb
+C:\Users\AzSoft\source\repos\CompileDocuments\Compile.Documents.Business\obj\Debug\net8.0\ref\Compile.Documents.Business.dll
